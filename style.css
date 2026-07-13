@@ -404,15 +404,7 @@ body{
     background:#15803d;
 
 }
-.pdf-section{
 
-    max-width:1000px;
-
-    margin:50px auto;
-
-    padding:0 20px;
-
-}
 
 .pdf-section h2{
 
@@ -424,19 +416,26 @@ body{
 
 }
 
+.pdf-section{
+    margin:50px auto;
+    text-align:center;
+}
+
 .pdf-viewer{
 
-    width:100%;
+    width:70%;
 
     height:900px;
 
     border:none;
 
-    border-radius:12px;
+    display:block;
 
-    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    margin:20px auto;
 
-    background:#fff;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+
+    border-radius:10px;
 
 }
 
